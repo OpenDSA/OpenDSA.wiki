@@ -1,3 +1,3 @@
-Welcome to the OpenDSA wiki!
+Please see the real OpenDSA Wiki at http://algoviz.org/ebook.
 
-For complete details about this project, see: http://algoviz.org/OpenDSA.
+For complete details about the OpenDSA project, see: http://algoviz.org/OpenDSA.
