@@ -2,4 +2,4 @@ Please see the real OpenDSA Wiki at http://algoviz.org/ebook.
 
 For complete details about the OpenDSA project, see: http://algoviz.org/OpenDSA.
 
-`Status <https://github.com/OpenDSA/OpenDSA/wiki/Status` Page
+Link to `Status <https://github.com/OpenDSA/OpenDSA/wiki/Status`_ Page
