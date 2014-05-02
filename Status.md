@@ -5,7 +5,7 @@ Topic | Issue # | Who | Status
 Active and/or high priority: |
 Natural Language Issues | #224 | Kasper | Polishing of JSAV interpreter object; Some infrastructure translations needed
 Coding Language Issues | #225 | Dan | Testing; need support for single-item language assignment
----
+--- |
 Some Day |
 Overhaul login process |
 
