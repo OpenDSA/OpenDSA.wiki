@@ -2,5 +2,5 @@ This is our tracking page for OpenDSA project infrastructure status. "OpenDSA" h
 
 Topic | Issue # | Who | Status
 --- | --- | --- | ---
-Natural Language Issues | | Kasper | Polishing of JSAV interpreter object
+Natural Language Issues | | Kasper | Polishing of JSAV interpreter object// Some infrastructure translations needed
 Coding Language Issues | | Dan | Testing; need support for single-item language assignment
