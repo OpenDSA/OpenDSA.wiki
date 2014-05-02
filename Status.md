@@ -9,6 +9,7 @@ Coding Language Issues | #225 | Dan | In testing; need support for single-item l
 Glossary Issues | #215 | Tommy/Cliff | Prototype support for concept map view in development
 
 Medium priority:
+
 Topic | Issue # | Who | Status
 --- | --- | --- | ---
 Iframe'ed mini-slideshows | #223 | Dan | Implementation plan has been developed
