@@ -20,5 +20,5 @@ Wish list for "some day":
 Topic | Issue # 
 --- | --- 
 Overhaul login process | #226 
-GUI for developing/editing configuration files | #46 
+GUI for developing/editing configuration files | #227 
 
