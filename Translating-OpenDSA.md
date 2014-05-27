@@ -1,4 +1,4 @@
-The purpose of this page is to provide information about how (human language) translating should be done in the OpenDSA project. For information on how to change between programming languages in displayed program listings, see the `changing code <https://github.com/OpenDSA/OpenDSA/wiki/Change-Code>`_ page.
+The purpose of this page is to provide information about how (human language) translating should be done in the OpenDSA project. For information on how to change between programming languages in displayed program listings, see the [changing code](https://github.com/OpenDSA/OpenDSA/wiki/Change-Code) page.
 
 ##General
 The OpenDSA project uses [ISO 639-1](http://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) two-letter language codes to manage translations.
