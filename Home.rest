@@ -6,6 +6,6 @@ For complete details about the OpenDSA project, see: http://algoviz.org/OpenDSA.
 
 Here are links to pages in this Wiki:
 
-`Internationalization support <https://github.com/OpenDSA/OpenDSA/wiki/Translating-OpenDSA>`
+`Internationalization support <https://github.com/OpenDSA/OpenDSA/wiki/Translating-OpenDSA>`_
 
-`Changing program code display <https://github.com/OpenDSA/OpenDSA/wiki/Change-Code>`
+`Changing program code display <https://github.com/OpenDSA/OpenDSA/wiki/Change-Code>`_
