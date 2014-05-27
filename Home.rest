@@ -3,3 +3,7 @@ The most important link at present is to the `Infrastructure Status <https://git
 Note that there is a separate OpenDSA Wiki at http://algoviz.org/ebook. We might merge that material into this wiki at some point.
 
 For complete details about the OpenDSA project, see: http://algoviz.org/OpenDSA.
+
+Here are links to pages in this Wiki:
+* `Internationalization support <https://github.com/OpenDSA/OpenDSA/wiki/Translating-OpenDSA>`
+* `Changing program code display <https://github.com/OpenDSA/OpenDSA/wiki/Change-Code>`
