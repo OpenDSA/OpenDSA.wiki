@@ -1,5 +1,3 @@
-The most important link at present is to the `Infrastructure Status <https://github.com/OpenDSA/OpenDSA/wiki/Status>`_ Page
-
 Note that there is a separate OpenDSA Wiki at http://algoviz.org/ebook. We might merge that material into this wiki at some point.
 
 For complete details about the OpenDSA project, see: http://algoviz.org/OpenDSA.
