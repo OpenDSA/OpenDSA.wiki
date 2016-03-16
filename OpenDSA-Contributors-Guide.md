@@ -1,7 +1,7 @@
 Thank you for your interest in contributing to the OpenDSA project. We seek to provide high-quality content for learning a wide variety of Computer Science topics, visually and interactively. To reach our goals, we will need a lot of help!
 
 For a list of projects that you might consider, see the 
-`Contribution Wish List <https://github.com/OpenDSA/OpenDSA/wiki/Contribution-Wish-List>`_.
+`Contribution Wish List <https://github.com/OpenDSA/OpenDSA/wiki/Contribution-Wish-List>`_ .
 
 Primary documentation for getting started can be found at http://opendsa.readthedocs.org/.
 
