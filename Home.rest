@@ -1,4 +1,6 @@
-For complete details about the OpenDSA project, see: http://algoviz.org/OpenDSA.
+For an introduction to the OpenDSA project, see: http://algoviz.org/OpenDSA.
 
 We do not use these wiki pages to manage our formal documentation for the OpenDSA project.
 Instead, you can find project documentation contained within ~OpenDSA/Doc/source, compiled and mirrored at http://opendsa.readthedocs.org/.
+
+If you would like to contribute to the OpenDSA project, please see our "Wish List":https://github.com/OpenDSA/OpenDSA/wiki/Contribution-Wish-List and our Contributors Guide.
