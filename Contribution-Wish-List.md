@@ -1,0 +1,2 @@
+This page contains a list of potential contributions to OpenDSA. Generally speaking, there are two classes of contribution: content and infrastructure. Content projects are often relatively small, and do not require any particular technical knowledge beyond standard HTML/CSS/JavaScript. These can serve as good learning projects for basic webpage development. Infrastructure projects often require prerequisite knowledge of some additional web technology, as well as the necessary aspects of our existing framework that the infrastructure must fit into.
+
