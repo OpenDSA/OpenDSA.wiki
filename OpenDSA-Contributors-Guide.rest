@@ -11,6 +11,6 @@ The easiest way for people to get started contributing is to write some content.
 * Create for yourself sub-directories in the appropriate places. That is, if you want to create visualizations, then create a new "chapter" directory in AV. New prose modules would go into a new "chapter" in RST, and so forth.   Please use the same name for your "chapter" across all directories where you create content.
 * As appropriate, copy existing files that you wish to modify into your new directories.
 * Make your changes.
-* Submit a pull request, making sure that you tell us the names and locations of all subdirectories where you content appears.
+* Submit a pull request, making sure that you tell us the names and locations of all subdirectories where your newly-created content appears.
 
 Thank you for any help that you can provide!
