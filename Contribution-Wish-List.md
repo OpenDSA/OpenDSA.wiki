@@ -30,7 +30,7 @@ Infrastructure:
   interaction log with Caliper can be a good starting point towards
   moving OpenDSA logs to a standard learning analytics framework.
 
-New Content: (Section #s refer to Everything book)
+New Content: (Section #s refer to "Everything":http://algoviz.org/OpenDSA/NewKA/OpenDSA/Books/Everything/ book)
 * AlgAnal growth rates exercise (8.3)
 * Exercises for insert to/delete from doubly linked lists (9.7)
 * Stack programming execise: Balanced parentheses check
