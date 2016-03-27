@@ -57,8 +57,9 @@ New Content: (Section #s refer to the `Everything <http://algoviz.org/OpenDSA/Ne
 * Disk drive: Two figures, presentation visualizations (14.3)
   A lot could be done
 * Programmer's view of files: Improve presentation (14.5)
+* Hashing: The code snippets are hard-wired into the modules. Need to be implemented as proper programs, with testing.
 * Hash functions: Better visualizations, especially for mid-square (15.3)
-* Hashing analsysis: Improve, visualizations (15.8)
+* Hashing analysis: Improve, visualizations (15.8)
 * Buddy method visualization and exercise (16.9)
 * Garbage.html visualizations and exercises (16.10)
 * Inverted file JSAV images (17.2)
