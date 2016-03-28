@@ -58,6 +58,8 @@ New Content: (Section #s refer to the `Everything <http://algoviz.org/OpenDSA/Ne
   A lot could be done
 * Programmer's view of files: Improve presentation (14.5)
 * Hashing: The code snippets are hard-wired into the modules. Need to be implemented as proper programs, with testing.
+* Birthday calculator: Revise this so that the tasks to perform are more obvious. Perhaps list the questions in the   
+  interface, and give individual checkboxes when completed.
 * Hash functions: Better visualizations, especially for mid-square (15.3)
 * Hashing analysis: Improve, visualizations (15.8)
 * Buddy method visualization and exercise (16.9)
