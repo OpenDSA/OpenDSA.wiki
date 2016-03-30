@@ -5,4 +5,4 @@ Instead, you can find project documentation contained within ~OpenDSA/Doc/source
 
 If you would like to contribute to the OpenDSA project, please see our 
 `Wish List <https://github.com/OpenDSA/OpenDSA/wiki/Contribution-Wish-List>`_
-and our `Contributors' Guide <https://github.com/OpenDSA/OpenDSA/wiki/OpenDSA-Contributors-Guide>`_.
+and our `Contributors' Guide <https://github.com/OpenDSA/OpenDSA/wiki/OpenDSA-Contributors'-Guide>`_.
