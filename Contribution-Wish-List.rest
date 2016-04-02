@@ -11,26 +11,15 @@ Major projects:
 Infrastructure:
 
 * Develop a GUI editor for configuration files
-* Improve Sphinx support for presentation (coursenotes "powerpoint")
-  view
+* Improve Sphinx support for presentation (coursenotes "powerpoint") view
 * Python language version for the example code snippets
-* Translation of AVs and exercises to foreign languages (for anyone
-  fluent in some foreign language)
-* Improve the code coloring support. Currently, we use pygments to
-  colorize ..codeincludes, but it doesn't work in psuedocode blocks.
-  And we need to make sure that we cover all the coding languages that
-  we want to use.
-* LTI 2.0 support for storing student exercise state. Ideal OpenDSA
-  use case is KA proficiency exercise where student has to correctly
-  answer certain number of question to get the exercise points, In
-  this case student can answer as much as he can in one sitting and
-  come back later to continue. Another use case is programming
-  exercise, it would be nice if student can submit part of his program
-  and come later to finish it.
-* Integration of IMS Global learning analytics (aka Caliper
-  Framework). A prototype that shows the ability to integrate OpenDSA
-  interaction log with Caliper can be a good starting point towards
-  moving OpenDSA logs to a standard learning analytics framework.
+* Translation of AVs and exercises to foreign languages (for anyone fluent in some foreign language)
+* Improve the code coloring support. Currently, we use pygments to colorize ..codeincludes, but it doesn't work in psuedocode blocks. And we need to make sure that we cover all the coding languages that we want to use.
+* LTI 2.0 support for storing student exercise state. Ideal OpenDSA use case is KA proficiency exercise where student has to correctly answer certain number of question to get the exercise points, in this case student can answer as much as he can in one sitting and come back later to continue. Another use case is programming exercise, it would be nice if student can submit part of his program and come later to finish it. Note that Instructure now has LTI 2.0 support for Canvas communications.
+* Integration of IMS Global learning analytics (aka Caliper Framework). A prototype that shows the ability to integrate OpenDSA interaction log with Caliper can be a good starting point towards moving OpenDSA logs to a standard learning analytics framework. At some point, either IMS or Instructure will implement   a "rails engine" to support this.
+* Support integration between OpenDSA and Desire2Learn LMS.
+* Support integration between OpenDSA and Moodle.
+
 
 New Content: (Section #s refer to the `Everything <http://algoviz.org/OpenDSA/NewKA/OpenDSA/Books/Everything/>`_ book)
 
