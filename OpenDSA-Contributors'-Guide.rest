@@ -3,7 +3,7 @@ Thank you for your interest in contributing to the OpenDSA project. We seek to p
 For a list of projects that you might consider, see the 
 `Contribution Wish List <https://github.com/OpenDSA/OpenDSA/wiki/Contribution-Wish-List>`_.
 
-Primary documentation for getting started can be found at http://opendsa.readthedocs.org/.
+Primary documentation for getting started can be found at http://opendsa.readthedocs.io/.
 
 The easiest way for people to get started contributing is to write some content. For new developers, our preferred way to receive contributions is in the form of a pull request, with your revisions organized to not interfere with existing content. Note that content appears in the sub-directories AV, RST, Exercises, and SourceCode. Each of these further divide their content topically. If you want to contribute content, then do the following:
 
