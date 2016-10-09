@@ -1,4 +1,4 @@
-For an introduction to the OpenDSA project, see: http://algoviz.org/OpenDSA.
+For an introduction to the OpenDSA project, see: http://opendsa.org/.
 
 We do not use these wiki pages to manage our formal documentation for the OpenDSA project.
 Instead, you can find project documentation contained within ~OpenDSA/Doc/source, compiled and mirrored at http://opendsa.readthedocs.io/.
