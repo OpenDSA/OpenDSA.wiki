@@ -1,12 +1,12 @@
 If you are just getting started with OpenDSA content creation, we've created a SimpleDemo learning module to help you explore the relationship between the textual content, algorithm visualizations, and interactive exercises in an OpenDSA learning module.   To begin your exploration with the SimpleDemo, once you have cloned the OpenDSA repository, **cd** to the OpenDSA directory and issue the following commands:
 
-    $ git checkout NewKA
+    $ git checkout master
     $ git submodule init
     $ make pull
 
 This will ensure that you are: 
 
-* Using the NewKA branch of the repository.   This is the easiest branch to start using when you want to view content you've created locally on your own machine instead of on the OpenDSA content server.
+* Using the master branch of the repository.   This is the branch to start using when you want to view content you've created locally on your own machine.  At a later time you may want to move this content to the OpenDSA content server.   For the time being we defer a discussion of how to do that.
 * Correctly initializing the JSAV algorithm visualization library and Khan Academy exercise infracstructure, which are other open source libraries we rely upon
 
 Assuming that you have installed all other necessary software described at http://opendsa.readthedocs.io/en/latest/GettingStarted.html#tools, you are now ready to compile and view the SimpleDemo learning module.   At your command prompt, issue the command:
