@@ -9,10 +9,11 @@ Major projects:
 * Graph algorithm support: Better visualizations and exercises
 * Fast Fourier Transforms: Revise SeniorAlgAnal/FFT.rst, creating slideshows and integrating the material in StoryBoard/FFT.pptx
 * Formal Languages material: JFlap translation
+* Complete the conversion of the Glossary to a Concept Map
 
 Infrastructure:
-
-* Develop a GUI editor for configuration files
+* Develop a GUI editor for configuration files. This has partly been done, to support selecting modules for a book. What we need now is the part that deals with what is inside a module's RST file. Hosam is planning to write a script that parses and analyzes all of the RST files, creating a JSON file. This JSON file could be operated on by the GUI, meaning that it never actually has to understand RST files itself.
+* Complete Souleymane's GUI Instructor tool for examining a student's attempts on selected questions.
 * Improve Sphinx support for presentation (coursenotes "powerpoint") view
 * Translation of AVs and exercises to foreign languages (for anyone fluent in some foreign language)
 * Improve the code coloring support. Currently, we use pygments to colorize ..codeincludes, but it doesn't work in psuedocode blocks. And we need to make sure that we cover all the coding languages that we want to use.
@@ -23,6 +24,7 @@ Infrastructure:
 
 
 New Content: (Section #s refer to the `Everything <http://algoviz.org/OpenDSA/NewKA/OpenDSA/Books/Everything/>`_ book)
+* Convert all Processing code to regular Java and eliminate Processing from the system
 * Java Generics version for all code snippets
 * C++ versions for all code snippets
 * Python language version for the example code snippets
