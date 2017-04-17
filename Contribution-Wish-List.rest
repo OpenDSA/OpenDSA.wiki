@@ -14,6 +14,7 @@ Major projects:
 * Pedagogical assessment project to evaluate using spot-check questions in slideshows (basic JSAV infrastructure support should be in place already)
 
 Infrastructure:
+
 * Develop a GUI editor for configuration files. This has partly been done, to support selecting modules for a book. What we need now is the part that deals with what is inside a module's RST file. Hosam is planning to write a script that parses and analyzes all of the RST files, creating a JSON file. This JSON file could be operated on by the GUI, meaning that it never actually has to understand RST files itself.
 * Complete Souleymane's GUI Instructor tool for examining a student's attempts on selected questions.
 * Improve Sphinx support for presentation (coursenotes "powerpoint") view
