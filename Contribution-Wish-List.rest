@@ -8,6 +8,7 @@ Major projects:
 * AVL, Splay Trees, Red-Black Trees
 * Graph algorithm support: Better visualizations and exercises
 * Fast Fourier Transforms: Revise SeniorAlgAnal/FFT.rst, creating slideshows and integrating the material in StoryBoard/FFT.pptx
+* Formal Languages material: JFlap translation
 
 Infrastructure:
 
