@@ -27,6 +27,7 @@ Infrastructure:
 
 
 New Content: (Section #s refer to the `Everything <http://algoviz.org/OpenDSA/NewKA/OpenDSA/Books/Everything/>`_ book)
+
 * Convert all Processing code to regular Java and eliminate Processing from the system
 * Java Generics version for all code snippets
 * C++ versions for all code snippets
