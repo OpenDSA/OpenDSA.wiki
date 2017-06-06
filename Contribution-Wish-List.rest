@@ -12,6 +12,7 @@ Major projects:
 * Complete the conversion of the Glossary to a Concept Map
 * Implement (and assess the value of) verbal narration support for some slideshows (basic JSAV infrastructure support should be in place already)
 * Pedagogical assessment project to evaluate using spot-check questions in slideshows (basic JSAV infrastructure support should be in place already)
+* Develop tutorials for (JUnit) testing and debugging. In particular, implement an interactive exercise for writing tests for a triangle categorization problem.
 
 Infrastructure:
 
