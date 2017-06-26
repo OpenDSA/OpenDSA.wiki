@@ -83,7 +83,7 @@ New Content: (Section #s refer to the `Everything <http://algoviz.org/OpenDSA/Ne
 * Slideshows for recurrence techniques (23.2)
 * Amortized analysis: visualizations, exercises, more stuff (23.3)
 * Dynamic programming slideshows (24.1)
-* Skip List AVs and exercises (24.8)
+* Skip List proficiency exercises, and summary question exercises (24.8)
 * Lower bounds visualizations and exercises (Chapter 25)
 * Visualizations and exercises for GenTreeImplement.html (26.1)
 * Visualizations and exercises for K-ary trees (26.2)
