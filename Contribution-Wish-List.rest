@@ -25,6 +25,7 @@ Infrastructure:
 * Integration of IMS Global learning analytics (aka Caliper Framework). A prototype that shows the ability to integrate OpenDSA interaction log with Caliper can be a good starting point towards moving OpenDSA logs to a standard learning analytics framework. At some point, either IMS or Instructure will implement   a "rails engine" to support this.
 * Support integration between OpenDSA and Desire2Learn LMS.
 * Support integration between OpenDSA and Moodle.
+* Question tagging support
 
 
 New Content: (Section #s refer to the `Everything <http://algoviz.org/OpenDSA/NewKA/OpenDSA/Books/Everything/>`_ book)
