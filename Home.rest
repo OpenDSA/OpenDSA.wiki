@@ -4,7 +4,8 @@ We do not use these wiki pages to manage our formal documentation for the OpenDS
 Instead, you can find project documentation contained within ~OpenDSA/Doc/source, compiled and mirrored at http://opendsa.readthedocs.io/.
 
 If you would like to contribute to the OpenDSA project, please see our 
-`Wish List <https://github.com/OpenDSA/OpenDSA/wiki/Contribution-Wish-List>`_
+`Wish List <https://github.com/OpenDSA/OpenDSA/wiki/Contribution-Wish-List>`_,
+our list of `Research Questions <https://github.com/OpenDSA/OpenDSA/wiki/Research-Questions>`_,
 and our `Contributors' Guide <https://github.com/OpenDSA/OpenDSA/wiki/OpenDSA-Contributors'-Guide>`_.
 
 If you have questions, see our Piazza forum at https://piazza.com/class/i1v25wdagpr6sn.
