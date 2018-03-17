@@ -5,10 +5,10 @@ Major projects:
 * Spatial data structures visualizations and exercises
 * Sorting empirical timings
 * B Trees
-* AVL, Splay Trees, Red-Black Trees
+* AVL, Splay Trees, Red-Black Trees Visualizations
 * Graph algorithm support: Better visualizations and exercises
 * Fast Fourier Transforms: Revise SeniorAlgAnal/FFT.rst, creating slideshows and integrating the material in StoryBoard/FFT.pptx
-* Formal Languages material: JFlap translation
+* Formal Languages material: JFLAP re-implementation, along with other visualizations and exercises
 * Complete the conversion of the Glossary to a Concept Map
 * Implement (and assess the value of) verbal narration support for some slideshows. We can do with automatic Google text-to-speech support.
 * Pedagogical assessment project to evaluate using spot-check questions in slideshows (basic JSAV infrastructure support should be in place already)
