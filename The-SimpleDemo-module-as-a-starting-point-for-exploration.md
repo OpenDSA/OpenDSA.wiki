@@ -21,8 +21,8 @@ You should see the message:
 
     Serving HTTP on 0.0.0.0 port 8000
 
-Next direct your browser to http://localhost:8000/Books/simple_demo/html/index.html to view the content of the SimpleDemo book.   
+Next direct your browser to http://localhost:8000/Books/SimpleDemo/html/index.html to view the content of the SimpleDemo book.   
 
-Then start tinkering with the textual content in the **RST/en/SimpleDemo directory**, the slideshows in the **AV/SimpleDemo** directory, and and the interactive exercises in the **Exercises/SimpleDemo** directory to explore how to turn the SimpleDemo into your own creation.   If you add new sections or subsections to your content, you may have to edit the configuration file in **config/simple_demo.json** to reference those new sections.
+Then start tinkering with the textual content in the **RST/en/SimpleDemo directory**, the slideshows in the **AV/SimpleDemo** directory, and and the interactive exercises in the **Exercises/SimpleDemo** directory to explore how to turn the SimpleDemo into your own creation.   If you add new sections or subsections to your content, you may have to edit the configuration file in **config/SimpleDemo.json** to reference those new sections.
 
 Have fun!
