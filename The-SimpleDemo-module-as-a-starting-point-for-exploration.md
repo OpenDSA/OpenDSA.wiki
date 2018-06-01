@@ -11,7 +11,7 @@ This will ensure that you are:
 
 Assuming that you have installed all other necessary software described at http://opendsa.readthedocs.io/en/latest/GettingStarted.html#tools, you are now ready to compile and view the SimpleDemo learning module.   At your command prompt, issue the command:
 
-    $ make simple_demo
+    $ make SimpleDemo
 
 Once the book compiles, start the OpenDSA local content server by typing the following at your command prompt:
 
