@@ -5,7 +5,6 @@ Major projects:
 * B Trees visualizations and exercises
 * Spatial data structures visualizations and exercises
 * AVL, Splay Trees, Red-Black Trees Visualizations and exercises
-* Sorting empirical timings
 
 
 Infrastructure:
@@ -45,10 +44,8 @@ New Content: (Section #s refer to the `Everything <http://algoviz.org/OpenDSA/Ne
 * Disk drive: Two figures, presentation visualizations (14.3). A lot could be done.
 * Programmer's view of files: Improve presentation (14.5)
 * Hashing: The code snippets are hard-wired into the modules. Need to be implemented as proper programs, with testing.
-* Birthday calculator (15.2): Revise this so that the tasks to perform are more obvious. Perhaps list the questions in the interface, and give individual checkboxes when completed.
 * Hash functions: Better visualizations, especially for mid-square (15.3)
 * Hashing analysis: Improve, visualizations (15.8)
-* Buddy method visualization and exercise (16.9)
 * Garbage.html visualizations and exercises (16.10)
 * Inverted file JSAV images (17.2)
 * ISAM visualization (17.3)
@@ -67,7 +64,7 @@ New Content: (Section #s refer to the `Everything <http://algoviz.org/OpenDSA/Ne
 * Interpolation search: Visualizations and exercises (21.3)
 * Bit vectors for arrays: Visualizations and exercises (21.5)
 * AVL Tree AVs and exercises (22.2)
-* Splay tree AVs and exercises (22.3) [See Andy Stree's Java applets]
+* Splay tree AVs and exercises (22.3) [See Andy Street's Java applets]
 * Red-black tree module (22.4) [See Kasper's exercise]
 * Slideshows for summation techniques (23.1)
 * Slideshows for recurrence techniques (23.2)
