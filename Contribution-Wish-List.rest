@@ -2,26 +2,19 @@ This page contains a list of potential contributions to OpenDSA. Generally speak
 
 Major projects:
 
+* B Trees visualizations and exercises
 * Spatial data structures visualizations and exercises
+* AVL, Splay Trees, Red-Black Trees Visualizations and exercises
 * Sorting empirical timings
-* B Trees
-* AVL, Splay Trees, Red-Black Trees Visualizations
-* Graph algorithm support: Better visualizations and exercises
-* Fast Fourier Transforms: Revise SeniorAlgAnal/FFT.rst, creating slideshows and integrating the material in StoryBoard/FFT.pptx
-* Formal Languages material: JFLAP re-implementation, along with other visualizations and exercises
-* Complete the conversion of the Glossary to a Concept Map
-* Assess the value of verbal narration support for slideshows.
-* Pedagogical assessment project to evaluate using spot-check questions in slideshows (basic JSAV infrastructure support should be in place already)
-* Complete tutorials for (JUnit) testing and debugging. Initial prototype exercises were created, and now need to be integrated and made score-able.
+
 
 Infrastructure:
 
+* New feature for presentation slideshows: Support "writing on" the slides during lecture. This could be entirely client side, and probably the annotation layer does not need to be saved once the browser window is closed.
 * Better support for arrowheads. Currently we are running into limitations imposed by Raphael. We would like the ability to separate arrow size from stroke width. We would like a reliable way to change arrowhead color. Adding an arrowhead should put it in the right orientation, but now that requires that the underlying data structure do a .layout() operation, which can lead to visual inconsistencies.
 * Complete the GUI Instructor tool for examining a student's attempts on selected questions.
-* Improve Sphinx support for presentation (coursenotes "powerpoint") view
-* New feature for presentation slideshows: Support "writing on" the slides during lecture. This could be entirely client side, and probably the annotation layer does not need to be saved once the browser window is closed.
 * Translate AVs and exercises to various foreign languages (for anyone fluent in some foreign language)
-* Improve the code coloring support. Currently, we use pygments to colorize ..codeincludes, but it doesn't work in psuedocode blocks. And we need to make sure that we cover all the coding languages that we want to use. C++ seems to be colored differently from the Java-like languages.
+* Improve the code coloring support. Currently, we use pygments to colorize codeinclude directives, but it doesn't work in psuedocode blocks. And we need to make sure that we cover all the coding languages that we want to use. C++ seems to be colored differently from the Java-like languages.
 * LTI 2.0 support for storing student exercise state. Ideal OpenDSA use case is KA proficiency exercise where student has to correctly answer certain number of question to get the exercise points, in this case student can answer as much as he can in one sitting and come back later to continue. Another use case is programming exercise, it would be nice if student can submit part of his program and come later to finish it. Note that Instructure now has LTI 2.0 support for Canvas communications.
 * Integration of IMS Global learning analytics (aka Caliper Framework). A prototype that shows the ability to integrate OpenDSA interaction log with Caliper can be a good starting point towards moving OpenDSA logs to a standard learning analytics framework. At some point, either IMS or Instructure will implement   a "rails engine" to support this.
 * Support integration between OpenDSA and Desire2Learn LMS.
@@ -37,8 +30,8 @@ New Content: (Section #s refer to the `Everything <http://algoviz.org/OpenDSA/Ne
 * Python language version for the example code snippets
 * AlgAnal growth rates exercise (8.3)
 * Exercises for insert to/delete from doubly linked lists (9.7)
-* Stack programming execise: Balanced parentheses check
-* Stack programming execise: Insertion sort with stack
+* Stack programming exercise: Balanced parentheses check
+* Stack programming exercise: Insertion sort with stack
 * Coding examples for design patterns (11.1)
 * 1 JSAV image for BST.html (12.11)
 * JSAV image and slideshow for BSTCheck problem (12.15)
