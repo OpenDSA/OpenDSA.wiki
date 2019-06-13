@@ -23,6 +23,7 @@ Infrastructure:
 
 New Content: (Section #s refer to the `Everything <http://algoviz.org/OpenDSA/NewKA/OpenDSA/Books/Everything/>`_ book)
 
+*  Update the “How to use this system” module. Add lots of images to show off the elements. Add material explaining the concept map glossary and the narration support.
 * Convert all Processing code to regular Java and eliminate Processing from the system
 * Java Generics version for all code snippets
 * C++ versions for all code snippets
