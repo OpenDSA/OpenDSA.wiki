@@ -2,7 +2,7 @@ This page contains a list of potential contributions to OpenDSA. Generally speak
 
 Major projects:
 
-* B Trees visualizations and exercises
+* B Trees visualizations and exercises [This is now partly finished.]
 * Spatial data structures visualizations and exercises
 * AVL, Splay Trees, Red-Black Trees Visualizations and exercises
 
